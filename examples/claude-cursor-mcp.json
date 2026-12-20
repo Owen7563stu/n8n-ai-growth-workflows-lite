@@ -6,7 +6,7 @@
         "-y",
         "@apify/actors-mcp-server",
         "--actors",
-        "glirien_labs/reddit-hn-buying-intent-finder,glirien_labs/b2b-lead-tech-enricher,glirien_labs/saas-pricing-changelog-monitor,glirien_labs/job-board-hiring-signal-intel,glirien_labs/ecom-price-intel"
+        "owenlian_dev/reddit-hn-buying-intent-finder,owenlian_dev/b2b-lead-tech-enricher,owenlian_dev/saas-pricing-changelog-monitor,owenlian_dev/job-board-hiring-signal-intel,owenlian_dev/ecom-price-intel"
       ],
       "env": {
         "APIFY_TOKEN": "REPLACE_WITH_YOUR_APIFY_TOKEN"

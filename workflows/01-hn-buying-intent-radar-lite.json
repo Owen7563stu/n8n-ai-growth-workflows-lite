@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## HN Buying-Intent Radar (Lite)\n\nFree, zero-API-key starter workflow using the public Hacker News Algolia search API.\n\n1. Edit the keywords in Query List to match your niche.\n2. Click Test Workflow to pull recent posts asking for alternatives or paid tools.\n3. Connect Output Ready to Slack, Discord, Email, or Google Sheets.\n\nNeed Reddit + HN combined scoring, pain-keyword extraction, and MCP support? Swap the HTTP node for the Apify Actor: glirien_labs/reddit-hn-buying-intent-finder.",
+        "content": "## HN Buying-Intent Radar (Lite)\n\nFree, zero-API-key starter workflow using the public Hacker News Algolia search API.\n\n1. Edit the keywords in Query List to match your niche.\n2. Click Test Workflow to pull recent posts asking for alternatives or paid tools.\n3. Connect Output Ready to Slack, Discord, Email, or Google Sheets.\n\nNeed Reddit + HN combined scoring, pain-keyword extraction, and MCP support? Swap the HTTP node for the Apify Actor: owenlian_dev/reddit-hn-buying-intent-finder.",
         "height": 230,
         "width": 430,
         "color": 4

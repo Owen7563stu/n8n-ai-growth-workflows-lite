@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Public Pricing Watcher (Lite)\n\nFree, zero-API-key starter workflow that monitors a public product or SaaS pricing page.\n\n1. Update Target Pages with public URLs you are allowed to fetch.\n2. Set expectedPrice to your baseline number.\n3. Connect Changed Branch to Slack, Telegram, or Email.\n\nFor JS-rendered pricing tables, multi-tier diffs, and changelog tracking, swap the fetch/parse steps with Apify Actor: glirien_labs/saas-pricing-changelog-monitor or glirien_labs/ecom-price-intel.",
+        "content": "## Public Pricing Watcher (Lite)\n\nFree, zero-API-key starter workflow that monitors a public product or SaaS pricing page.\n\n1. Update Target Pages with public URLs you are allowed to fetch.\n2. Set expectedPrice to your baseline number.\n3. Connect Changed Branch to Slack, Telegram, or Email.\n\nFor JS-rendered pricing tables, multi-tier diffs, and changelog tracking, swap the fetch/parse steps with Apify Actor: owenlian_dev/saas-pricing-changelog-monitor or owenlian_dev/ecom-price-intel.",
         "height": 230,
         "width": 430,
         "color": 4

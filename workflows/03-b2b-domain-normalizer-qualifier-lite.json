@@ -3,7 +3,7 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## B2B Lead Normalizer & ICP Gate (Lite)\n\nFree, zero-API-key starter workflow that normalizes inbound signup leads, filters out consumer free-mail domains, and applies basic ICP rules.\n\n1. Click Test Workflow to run with sample inbound leads.\n2. Or point your signup form webhook at Lead Webhook (POST /lead-intake-lite).\n3. Route Qualified leads into your CRM or enrichment step.\n\nWant automated tech-stack, role-email, and hiring-budget enrichment? Pipe qualified domains into Apify Actors: glirien_labs/b2b-lead-tech-enricher and glirien_labs/job-board-hiring-signal-intel.",
+        "content": "## B2B Lead Normalizer & ICP Gate (Lite)\n\nFree, zero-API-key starter workflow that normalizes inbound signup leads, filters out consumer free-mail domains, and applies basic ICP rules.\n\n1. Click Test Workflow to run with sample inbound leads.\n2. Or point your signup form webhook at Lead Webhook (POST /lead-intake-lite).\n3. Route Qualified leads into your CRM or enrichment step.\n\nWant automated tech-stack, role-email, and hiring-budget enrichment? Pipe qualified domains into Apify Actors: owenlian_dev/b2b-lead-tech-enricher and owenlian_dev/job-board-hiring-signal-intel.",
         "height": 230,
         "width": 440,
         "color": 4

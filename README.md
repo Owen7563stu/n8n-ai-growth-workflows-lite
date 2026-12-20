@@ -32,11 +32,11 @@ The free Lite workflows intentionally stay lightweight (plain HTTP + public APIs
 
 | Use Case | Hosted Apify Actor (MCP Ready) |
 |---|---|
-| Reddit + HN commercial buying-intent lead mining | [glirien_labs/reddit-hn-buying-intent-finder](https://apify.com/glirien_labs/reddit-hn-buying-intent-finder) |
-| B2B company contact, social & tech-stack enrichment | [glirien_labs/b2b-lead-tech-enricher](https://apify.com/glirien_labs/b2b-lead-tech-enricher) |
-| SaaS competitor pricing tiers & changelog diff monitor | [glirien_labs/saas-pricing-changelog-monitor](https://apify.com/glirien_labs/saas-pricing-changelog-monitor) |
-| B2B hiring intent & tech-budget signal extractor | [glirien_labs/job-board-hiring-signal-intel](https://apify.com/glirien_labs/job-board-hiring-signal-intel) |
-| E-commerce product price, discount & review intel | [glirien_labs/ecom-price-intel](https://apify.com/glirien_labs/ecom-price-intel) |
+| Reddit + HN commercial buying-intent lead mining | [owenlian_dev/reddit-hn-buying-intent-finder](https://apify.com/owenlian_dev/reddit-hn-buying-intent-finder) |
+| B2B company contact, social & tech-stack enrichment | [owenlian_dev/b2b-lead-tech-enricher](https://apify.com/owenlian_dev/b2b-lead-tech-enricher) |
+| SaaS competitor pricing tiers & changelog diff monitor | [owenlian_dev/saas-pricing-changelog-monitor](https://apify.com/owenlian_dev/saas-pricing-changelog-monitor) |
+| B2B hiring intent & tech-budget signal extractor | [owenlian_dev/job-board-hiring-signal-intel](https://apify.com/owenlian_dev/job-board-hiring-signal-intel) |
+| E-commerce product price, discount & review intel | [owenlian_dev/ecom-price-intel](https://apify.com/owenlian_dev/ecom-price-intel) |
 
 Ready-to-paste Claude Desktop / Cursor MCP config: [`examples/claude-cursor-mcp.json`](examples/claude-cursor-mcp.json).
 
